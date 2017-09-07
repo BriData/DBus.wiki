@@ -32,6 +32,6 @@
 
 <h3><a name="confirm">3.&nbsp;确认schema或者table添加成功</a></h3>
 <p>
-添加schema或table完成后可以打开grafana确认新添加表的数据是否被dbus stream系统抽取并处理，如下图，两组则线图分别表示：计数和延时，正常情况下计数图中"分发技计数器"和"增量计数器"两条线是重合的，如果出现问题请参考FAQ：<a href=“#”>grafana中无法显示统计数据的常见解决方案</a>
+添加schema或table完成后可以打开grafana确认新添加表的数据是否被dbus stream系统抽取并处理，如下图，两组则线图分别表示：计数和延时，正常情况下计数图中"分发技计数器"和"增量计数器"两条线是重合的，如果出现问题请参考FAQ：<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_grafana_err">grafana中无法显示统计数据的常见解决方案</a>
 <img src="https://github.com/BriData/DBus/blob/master/img/add_schema_table_5.png" /> 
 </p>
