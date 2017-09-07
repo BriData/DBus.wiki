@@ -58,9 +58,10 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
 ## 邮件：
 
 内容形式为：
-Address: abc@126.com
-Subject:DBus心跳监控报警
-Contents: 尊敬的先生/女士您好，Dbus心跳监控发现数据线路:/DBus/HeartBeat/Monitor/db/schema/table发生异常，报警次数:1,超时次数:1,请及时处理.
+
+    Address: abc@126.com
+    Subject: DBus心跳监控报警
+    Contents: 尊敬的先生/女士您好，Dbus心跳监控发现数据线路:/DBus/HeartBeat/Monitor/db/schema/table发生异常，报警次数:1,超时次数:1,请及时处理.
 
 ## DBus-Web
 
