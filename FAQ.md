@@ -1,11 +1,11 @@
-[_为什么grafana不显示统计数据？_](#faq_grafana_err)
+[_Q1:为什么grafana不显示统计数据？_](#faq_grafana_err)
 
-[_为什么monitor页面无法显示？_](#faq_monitor_err)
+[_Q2:为什么monitor页面无法显示？_](#faq_monitor_err)
 
-[_如何重新加载模块_](#faq_control_message)
+[_Q3:如何重新加载模块_](#faq_control_message)
 ***
 
-## <a name="faq_grafana_err">为什么grafana不显示统计数据？</a>
+## <a name="faq_grafana_err">Q1:为什么grafana不显示统计数据？</a>
 dbus是一个包含多个模块流式计算系统，实时数据需要经过的链路为：`canal`→`extractor`→`dispatcher`→`appender`，任何一个环节出现问题都可能导致grafana中无法显示统计数据，针对以下三种场景给出问题的可能的原因以及解决办法；
 * 添加schema或table
 
@@ -31,10 +31,10 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
     解决办法：登录dbus web进入到`Data table`菜单，在查询条件中选择datasource，在schemaName输入框中输入相应的schema name点击Search并在列表中找到停止处理数据的表（状态为非`ok`状态），点击`IncrementPuller`按钮即可恢复数据流.
 
 
-## <a name="faq_monitor_err">为什么monitor页面无法显示？</a>
+## <a name="faq_monitor_err">Q2:为什么monitor页面无法显示？</a>
 此页面的地址需在web配置页面进行配置，Global-Config的Monitor内容为此页面的地址。将统计数据的grafana页面的url填入Monitor保存即可。
 
-## <a name="faq_control_message">如何重新加载模块</a>
+## <a name="faq_control_message">Q3:如何重新加载模块</a>
 
 模块重新加载功能通过发送 `control message` 实现，请登录dbus web管理系统进入 `control message` 页面，如下图所示，其中 `message type` 定义了要加载的模块，`data source` 定义了要加载的数据源，`ctrl_topic` 表示消息写入的kafka topic，此项不需要修改，下方为消息预览和 `Send Control Message` 按钮，点击这个按钮即可完成控制消息的发送从而完成模块重新加载.
 ![send control message](https://github.com/BriData/DBus/blob/master/img/faq-send-control-message.png)
