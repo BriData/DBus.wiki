@@ -24,7 +24,8 @@
 
 推荐Kafka集群节点个数为奇数
 
-# 3 Kafka Manager
+# 3 Kafka Manager（可选）
+推荐使用kafka manger
 
 下载地址：https://github.com/yahoo/kafka-manager/releases
 
@@ -51,9 +52,6 @@
     canal.instance.filter.query.dcl = true      # 抽取dcl语句
     canal.instance.filter.query.dml = true      # 抽取dml语句
 
-    vim conf/dbName/instance.properties
-    canal.instance.filter.regex = .*\\..*       # 所有表
-
 在源库导入[Canal配置脚本](https://github.com/BriData/DBus/blob/master/initScript/canal.sql)
 
 详细配置请参考：https://github.com/alibaba/canal/wiki
@@ -63,6 +61,8 @@
 下载地址：https://grafana.com/grafana/download
 
 # 7 Influxdb
+
+下载地址：https://github.com/influxdata/influxdb
 
 请参考：https://github.com/BriData/DBus/wiki/QuickStart#2-influxdb%E9%85%8D%E7%BD%AE
 
