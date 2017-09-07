@@ -238,8 +238,8 @@ mvn license:aggregate-add-third-party
 List of third-party dependencies grouped by their license type.
 
     Apache 2.0:
+
         * druid (com.alibaba:druid:1.0.19 - https://github.com/alibaba/druid)
-        * fastjson (com.alibaba:fastjson:1.2.15 - https://github.com/alibaba/fastjson)
         * fastjson (com.alibaba:fastjson:1.2.29 - https://github.com/alibaba/fastjson)
         * canal client module for otter 1.0.22 (com.alibaba.otter:canal.client:1.0.22 - https://github.com/alibaba/canal/canal.client)
         * canal common module for otter 1.0.22 (com.alibaba.otter:canal.common:1.0.22 - http://b2b-doc.alibaba-inc.com/display/opentech/Otter)
@@ -253,11 +253,8 @@ List of third-party dependencies grouped by their license type.
         * dbus-stream-mysql (com.creditease.dbus:dbus-stream-mysql:0.3.0 - no url defined)
         * encoder-base (com.creditease.dbus:encoder-base:0.3.0 - no url defined)
         * mgr-base (com.creditease.dbus:mgr-base:0.3.0 - no url defined)
-        * Jackson-annotations (com.fasterxml.jackson.core:jackson-annotations:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
         * Jackson-annotations (com.fasterxml.jackson.core:jackson-annotations:2.5.4 - http://github.com/FasterXML/jackson)
-        * Jackson-core (com.fasterxml.jackson.core:jackson-core:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
         * Jackson-core (com.fasterxml.jackson.core:jackson-core:2.5.4 - https://github.com/FasterXML/jackson)
-        * jackson-databind (com.fasterxml.jackson.core:jackson-databind:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
         * jackson-databind (com.fasterxml.jackson.core:jackson-databind:2.5.4 - http://github.com/FasterXML/jackson)
         * Jackson-JAXRS-base (com.fasterxml.jackson.jaxrs:jackson-jaxrs-base:2.5.4 - http://wiki.fasterxml.com/JacksonHome/jackson-jaxrs-base)
         * Jackson-JAXRS-JSON (com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider:2.5.4 - http://wiki.fasterxml.com/JacksonHome/jackson-jaxrs-json-provider)
@@ -268,7 +265,6 @@ List of third-party dependencies grouped by their license type.
         * Guava: Google Core Libraries for Java (com.google.guava:guava:19.0 - https://github.com/google/guava/guava)
         * JSON.simple (com.googlecode.json-simple:json-simple:1.1 - http://code.google.com/p/json-simple/)
         * Disruptor Framework (com.lmax:disruptor:3.3.2 - http://lmax-exchange.github.com/disruptor)
-        * Disruptor Framework (com.lmax:disruptor:3.3.4 - http://lmax-exchange.github.com/disruptor)
         * Apache Commons CLI (commons-cli:commons-cli:1.3.1 - http://commons.apache.org/proper/commons-cli/)
         * Apache Commons Codec (commons-codec:commons-codec:1.9 - http://commons.apache.org/proper/commons-codec/)
         * Commons Collections (commons-collections:commons-collections:3.2.1 - http://commons.apache.org/collections/)
@@ -283,7 +279,6 @@ List of third-party dependencies grouped by their license type.
         * Commons Pool (commons-pool:commons-pool:1.5.4 - http://commons.apache.org/pool/)
         * The Netty Project (io.netty:netty:3.7.0.Final - http://netty.io/)
         * Bean Validation API (javax.validation:validation-api:1.1.0.Final - http://beanvalidation.org)
-        * Joda-Time (joda-time:joda-time:2.9.4 - http://www.joda.org/joda-time/)
         * Joda-Time (joda-time:joda-time:2.9.5 - http://www.joda.org/joda-time/)
         * Apache Log4j (log4j:log4j:1.2.16 - http://logging.apache.org/log4j/1.2/)
         * Apache Log4j (log4j:log4j:1.2.17 - http://logging.apache.org/log4j/1.2/)
@@ -291,24 +286,16 @@ List of third-party dependencies grouped by their license type.
         * Apache Avro (org.apache.avro:avro:1.8.0 - http://avro.apache.org)
         * Apache Commons Compress (org.apache.commons:commons-compress:1.8.1 - http://commons.apache.org/proper/commons-compress/)
         * Apache Commons Lang (org.apache.commons:commons-lang3:3.5 - http://commons.apache.org/proper/commons-lang/)
-        * Curator Client (org.apache.curator:curator-client:2.10.0 - http://curator.apache.org/curator-client)
         * Curator Client (org.apache.curator:curator-client:2.8.0 - http://curator.apache.org/curator-client)
-        * Curator Framework (org.apache.curator:curator-framework:2.10.0 - http://curator.apache.org/curator-framework)
         * Curator Framework (org.apache.curator:curator-framework:2.8.0 - http://curator.apache.org/curator-framework)
         * Curator Recipes (org.apache.curator:curator-recipes:2.8.0 - http://curator.apache.org/curator-recipes)
         * Apache HttpClient (org.apache.httpcomponents:httpclient:4.5.2 - http://hc.apache.org/httpcomponents-client)
         * Apache HttpCore (org.apache.httpcomponents:httpcore:4.4.4 - http://hc.apache.org/httpcomponents-core-ga)
         * Apache Kafka (org.apache.kafka:kafka-clients:0.10.0.0 - http://kafka.apache.org)
         * Apache Log4j API (org.apache.logging.log4j:log4j-api:2.1 - http://logging.apache.org/log4j/2.x/log4j-api/)
-        * Apache Log4j API (org.apache.logging.log4j:log4j-api:2.2 - http://logging.apache.org/log4j/2.x/log4j-api/)
-        * Apache Log4j API (org.apache.logging.log4j:log4j-api:2.3 - http://logging.apache.org/log4j/2.x/log4j-api/)
         * Apache Log4j Core (org.apache.logging.log4j:log4j-core:2.1 - http://logging.apache.org/log4j/2.x/log4j-core/)
-        * Apache Log4j Core (org.apache.logging.log4j:log4j-core:2.2 - http://logging.apache.org/log4j/2.x/log4j-core/)
-        * Apache Log4j Core (org.apache.logging.log4j:log4j-core:2.3 - http://logging.apache.org/log4j/2.x/log4j-core/)
-        * Apache Log4j Commons Logging Bridge (org.apache.logging.log4j:log4j-jcl:2.2 - http://logging.apache.org/log4j/2.x/log4j-jcl/)
+        * Apache Log4j Commons Logging Bridge (org.apache.logging.log4j:log4j-jcl:2.1 - http://logging.apache.org/log4j/2.x/log4j-jcl/)
         * Apache Log4j SLF4J Binding (org.apache.logging.log4j:log4j-slf4j-impl:2.1 - http://logging.apache.org/log4j/2.x/log4j-slf4j-impl/)
-        * Apache Log4j SLF4J Binding (org.apache.logging.log4j:log4j-slf4j-impl:2.2 - http://logging.apache.org/log4j/2.x/log4j-slf4j-impl/)
-        * Apache Log4j SLF4J Binding (org.apache.logging.log4j:log4j-slf4j-impl:2.3 - http://logging.apache.org/log4j/2.x/log4j-slf4j-impl/)
         * Storm Core (org.apache.storm:storm-core:1.0.1 - http://storm.apache.org/storm-core)
         * storm-kafka (org.apache.storm:storm-kafka:1.0.1 - http://storm.apache.org/external/storm-kafka)
         * Jackson (org.codehaus.jackson:jackson-core-asl:1.9.13 - http://jackson.codehaus.org)
@@ -332,9 +319,11 @@ List of third-party dependencies grouped by their license type.
         * snappy-java (org.xerial.snappy:snappy-java:1.1.2.4 - https://github.com/xerial/snappy-java)
 
     Apache Software Licenses:
+
         * Log4j Implemented Over SLF4J (org.slf4j:log4j-over-slf4j:1.6.6 - http://www.slf4j.org)
 
     BSD:
+
         * Kryo (com.esotericsoftware:kryo:3.0.3 - https://github.com/EsotericSoftware/kryo/kryo)
         * MinLog (com.esotericsoftware:minlog:1.3.0 - https://github.com/EsotericSoftware/minlog)
         * ReflectASM (com.esotericsoftware:reflectasm:1.10.1 - https://github.com/EsotericSoftware/reflectasm)
@@ -345,6 +334,7 @@ List of third-party dependencies grouped by their license type.
         * Reflections (org.reflections:reflections:0.9.11 - http://github.com/ronmamo/reflections)
 
     CDDL:
+
         * JavaBeans Activation Framework (JAF) (javax.activation:activation:1.1 - http://java.sun.com/products/javabeans/jaf/index.jsp)
         * javax.annotation API (javax.annotation:javax.annotation-api:1.2 - http://jcp.org/en/jsr/detail?id=250)
         * Java Servlet API (javax.servlet:javax.servlet-api:3.1.0 - http://servlet-spec.java.net)
@@ -368,6 +358,7 @@ List of third-party dependencies grouped by their license type.
         * jersey-media-json-jackson (org.glassfish.jersey.media:jersey-media-json-jackson:2.23.2 - https://jersey.java.net/project/jersey-media-json-jackson/)
 
     EPL:
+
         * Jetty :: Continuation (org.eclipse.jetty:jetty-continuation:9.2.14.v20151106 - http://www.eclipse.org/jetty)
         * Jetty :: Http Utility (org.eclipse.jetty:jetty-http:9.2.14.v20151106 - http://www.eclipse.org/jetty)
         * Jetty :: IO Utility (org.eclipse.jetty:jetty-io:9.2.14.v20151106 - http://www.eclipse.org/jetty)
@@ -380,29 +371,31 @@ List of third-party dependencies grouped by their license type.
         * Jetty Utilities (org.mortbay.jetty:jetty-util:6.1.26 - http://www.eclipse.org/jetty/jetty-parent/project/jetty-util)
 
     GPL:
+
         * javax.ws.rs-api (javax.ws.rs:javax.ws.rs-api:2.0.1 - http://jax-rs-spec.java.net)
 
     LGPL:
-        * Jackson-annotations (com.fasterxml.jackson.core:jackson-annotations:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
-        * Jackson-core (com.fasterxml.jackson.core:jackson-core:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
-        * jackson-databind (com.fasterxml.jackson.core:jackson-databind:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
+
         * JSQLParser library (com.github.jsqlparser:jsqlparser:0.9.5 - https://github.com/JSQLParser/JSqlParser)
         * Javassist (org.javassist:javassist:3.21.0-GA - http://www.javassist.org/)
 
     MIT:
+
         * JCL 1.1.1 implemented over SLF4J (org.slf4j:jcl-over-slf4j:1.7.12 - http://www.slf4j.org)
         * SLF4J API Module (org.slf4j:slf4j-api:1.7.12 - http://www.slf4j.org)
-        * SLF4J API Module (org.slf4j:slf4j-api:1.7.21 - http://www.slf4j.org)
         * SLF4J LOG4J-12 Binding (org.slf4j:slf4j-log4j12:1.6.1 - http://www.slf4j.org)
         * SLF4J LOG4J-12 Binding (org.slf4j:slf4j-log4j12:1.7.12 - http://www.slf4j.org)
 
     MPL:
+
         * Javassist (org.javassist:javassist:3.21.0-GA - http://www.javassist.org/)
 
     Public Domain:
+
         * XZ for Java (org.tukaani:xz:1.5 - http://tukaani.org/xz/java.html)
 
     The MIT License (MIT):
+
         * pagehelper (com.github.pagehelper:pagehelper:4.1.6 - https://github.com/pagehelper/Mybatis-PageHelper)
 
     Unknown License:
@@ -414,6 +407,7 @@ List of third-party dependencies grouped by their license type.
     WTFPL:
 
         * Reflections (org.reflections:reflections:0.9.11 - http://github.com/ronmamo/reflections)
+
 </code></pre>
 
 后端协议特殊说明：
@@ -441,10 +435,8 @@ List of third-party dependencies grouped by their license type.
 	经过检查是CDDL|GPL兼容协议
 
     LGPL:
-        * Jackson-annotations (com.fasterxml.jackson.core:jackson-annotations:2.3.5 - http://wiki.fasterxml.com/JacksonHome)   
-        * Jackson-core (com.fasterxml.jackson.core:jackson-core:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
-        * jackson-databind (com.fasterxml.jackson.core:jackson-databind:2.3.5 - http://wiki.fasterxml.com/JacksonHome)
-	经过查上面的Jackson是Apache 2.0|LGPL兼容协议
+        * JSQLParser library (com.github.jsqlparser:jsqlparser:0.9.5 - https://github.com/JSQLParser/JSqlParser)
+        经过查是Apache 2.0|LGPL兼容协议
         * Javassist (org.javassist:javassist:3.21.0-GA - http://www.javassist.org/)
 	经过查是Apache 2.0|LGPL|MPL兼容协议
 
