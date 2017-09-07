@@ -85,9 +85,6 @@
     vim application.properties
     zk.servers=ip1:port,ip2:port,...                        # zk集群地址与端口
 
-    vim consumer.properties
-    bootstrap.servers=ip:port,ip:port,...                   # kafka集群地址与端口
-
     vim mybatis.properties
     driver=com.mysql.jdbc.Driver                            # 驱动
     url=jdbc:mysql://ip:port/dbus?characterEncoding=utf-8   # jdbc连接
