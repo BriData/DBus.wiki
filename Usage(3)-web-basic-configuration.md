@@ -1,6 +1,6 @@
 **web配置之前，需配置storm的机器与部署web的机器之间ssh免密登录**
 <h2>全局配置</h2>
-<p>此部分为一些全局配置信息，为zk manager部分的/DBus/Commons路径下的配置文件global.properties中的配置内容</p>
+<p>此部分为一些全局配置信息，如kafka、zk地址、storm启动脚本路径等，与zk manager部分的/DBus/Commons路径下的配置文件相对应global.properties中的配置内容</p>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/web-basic-config_01.png" alt="" height="190"></p>
 <p>每次加载进此配置页面时，从相应配置文件中读取信息对每项配置进行初始赋值，若需修改则在此页面进行修改，并点击Save_Global保存，修改信息保存到相应配置文件。</p>
 <p>包括以下内容：</p>
