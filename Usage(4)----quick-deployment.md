@@ -13,7 +13,7 @@
 <li>赋予dbus用户对源端数据库待抽取表的select权限；</li>
 <p>具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/dbus.sql/">dbus.sql</a></p>
 </ul>
-<h2>一键上线步骤（如有问题具体参考FAQ<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_control_message">一键上线为何失败</a>）</h2>
+<h2>一键上线步骤（如有问题具体参考FAQ<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_deployment_err">一键上线为何失败</a>）</h2>
 <p>1、进入dbus web页面，点击New DataLine</p>
 <p><img width="649" src="https://github.com/BriData/DBus/blob/master/img/quick%20deployment_01.png" alt="" height="300"></p>
 <p>2、填写数据源基本信息</p>
