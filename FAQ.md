@@ -72,4 +72,4 @@ Contents: 尊敬的先生/女士您好，Dbus心跳监控发现数据线路:/DBu
 
 ## 心跳日志
 
-在心跳log中，搜索关键字：_Address_或_Subject_或_Contents_，即可找到报警记录
+在心跳log中，搜索关键字：`Address`或`Subject`或`Contents`，即可找到报警记录
