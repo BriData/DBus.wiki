@@ -1,3 +1,5 @@
+dbus依赖一些组件，以下是依赖组件的配置和安装说明。
+
 # 1 ZooKeeper
 
 下载地址：http://zookeeper.apache.org/releases.html
