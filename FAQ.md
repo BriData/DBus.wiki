@@ -43,4 +43,10 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
 
 ## <a name="faq_deployment_err">Q4:一键上线为何失败</a>
 
-一键上线需在DBA配置完成的前提下才能成功。
+一键上线需在下列配置的支持：
+1).dbusmgr
+2).kafka
+3).zookeeper
+4).grafana
+5).strom
+具体参考<a href="https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config">Usage(1) Download, Install, Config</a>，<a href="https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check">Usage(2)-Start-and-Check</a>
