@@ -3,6 +3,8 @@
 [_Q2:为什么monitor页面无法显示？_](#faq_monitor_err)
 
 [_Q3:如何重新加载模块_](#faq_control_message)
+
+[_Q4:一键上线为何失败_](#faq_control_message)
 ***
 
 ## <a name="faq_grafana_err">Q1:为什么grafana不显示统计数据？</a>
@@ -38,3 +40,7 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
 
 模块重新加载功能通过发送 `control message` 实现，请登录dbus web管理系统进入 `control message` 页面，如下图所示，其中 `message type` 定义了要加载的模块，`data source` 定义了要加载的数据源，`ctrl_topic` 表示消息写入的kafka topic，此项不需要修改，下方为消息预览和 `Send Control Message` 按钮，点击这个按钮即可完成控制消息的发送从而完成模块重新加载.
 ![send control message](https://github.com/BriData/DBus/blob/master/img/faq-send-control-message.png)
+
+## <a name="faq_deployment_err">Q4:一键上线为何失败</a>
+
+一键上线需在DBA配置完成的前提下才能成功。
