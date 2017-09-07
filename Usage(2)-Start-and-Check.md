@@ -1,16 +1,15 @@
-# ZooKeeper
+# 1 ZooKeeper
 
 启动
 
     bin/zkServer.sh start
 
-使用以下命令登陆ZooKeeper以查看是否可以正常使用
+初始化
 
-    bin/zkCli.sh -server [ip]:2181
+    cd /app/dbus-0.3.0/dbus-tools-0.3.0/bin
+    ./initZK.sh
 
-如果可以看到Welcome to ZooKeeper!，即表明ZooKeeper可以正常使用
-
-# Kafka
+# 2 Kafka
 
 启动
 
@@ -28,7 +27,11 @@
 
 如果出现INFO [Kafka Server 1], started (kafka.server.KafkaServer)，则表明kafka启动成功
 
-# Storm
+# 3 Kafka Manager
+
+启动方法请参考：https://github.com/yahoo/kafka-manager#starting-the-service
+
+# 4 Storm
 
 启动
 
@@ -42,7 +45,7 @@
 
 应当存在org.apache.storm.daemon.nimbus、org.apache.storm.ui.core、org.apache.storm.daemon.supervisor进程
 
-# Canal
+# 5 Canal
 
 启动
 
@@ -54,7 +57,7 @@
 
 应当存在com.alibaba.otter.canal.deployer.CanalLauncher进程
 
-# Grafana
+# 6 Grafana
 
 rpm启动方式
 
@@ -67,3 +70,13 @@ tar.gz启动方式
 查看是否可以访问grafana的地址：
 
     http://[ip]:3000
+
+# 7 DBus Web
+
+启动
+
+    cd /app/dbus-0.3.0/dbus-mgr-0.3.0
+    ./service.sh start                     # web service
+    ./manager.sh start                     # manager
+    ./httpserver.sh start                  # web
+    ./proxy.sh start                       # proxy
