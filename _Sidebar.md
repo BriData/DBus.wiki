@@ -8,7 +8,7 @@
 * [Usage(5). add schema and table](https://github.com/BriData/DBus/wiki/Usage(5)-add-schema-and-table)
 * [Usage(6). Initial load](https://github.com/BriData/DBus/wiki/Usage(6)-initial-load)
 * [Usage(7). global fullpuller](https://github.com/BriData/DBus/wiki/Usage(7)-global-fullpuller)
-* [Usage(8). sms mail customize](https://github.com/BriData/DBus/wiki/sms-mail-customize)
+* [Usage(8). sms mail customize](https://github.com/BriData/DBus/wiki/Usage(8)-sms-&-mail-customize)
 * [System Architecture](https://github.com/BriData/DBus/wiki/System-Architecture)
 * [FAQ](https://github.com/BriData/DBus/wiki/FAQ)
 * [Releases](https://github.com/BriData/DBus/releases)
