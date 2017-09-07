@@ -43,7 +43,7 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
 
 ## <a name="faq_deployment_err">Q4:一键上线为何失败</a>
 
-一键上线需在下列配置的支持：
+一键上线需下列配置的支持：
 <p>1).dbusmgr</p>
 <p>2).kafka</p>
 <p>3).zookeeper</p>
