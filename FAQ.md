@@ -9,7 +9,6 @@
 [_Q5:如何看监控和报警？_](#faq_view_monitor_alarm)
 
 [_Q6:如何授权dbus用户读取源端表_](#faq_auth_tab2dbus)
-
 ***
 
 ## <a name="faq_grafana_err">Q1:为什么grafana不显示统计数据？</a>
