@@ -1,9 +1,13 @@
 <h3>DBA配置说明</h3>
-以对schemaName1.tableName1的抽取为例，canal配置和dbus配置如下
-<h4>Canal</h4>
-<p>在源库中创建Canal用户，授权并启动，具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
+
+<li><h4>Canal</h4></li>
+<p>1、在源库中创建Canal用户，授权并启动，具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
+<pre>-- canal密码可由dba指定
+CREATE USER canal IDENTIFIED BY '你的密码:Canal';  
+GRANT SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';
+FLUSH PRIVILEGES; </pre>
 详细信息参考canal wiki说明：<a href="https://github.com/alibaba/canal/wiki/QuickStart">canal官方文档</a></p>
-<p>在canal安装目录下，修改配置文件</p>
+<p>2、在canal安装目录下，修改配置文件</p>
 <pre>
 cd /app/dbus-0.3.0/canal
 
@@ -11,8 +15,8 @@ vim conf/canal.properties
 canal.port=port                                          # canal端口号，同一台服务器上不能相同
 canal.zkServers=ip:port/DBus/canal/otter-testdb          # 配置zk中canal节点，testdb是新加线的名称，此路径必须和zk上/DBUS/Extractor/testdb-mysql-extractor/config.properties中的canal.zk.path相同
 canal.instance.filter.query.dcl = true                   # 抽取dcl语句
-canal.instance.filter.query.dml = true                   # 抽取dml语句
-
+canal.instance.filter.query.dml = true                   # 抽取dml语句</pre>
+<pre>
 mkdir conf/testdb
 vim conf/testdb/instance.properties
 
@@ -31,20 +35,20 @@ canal.instance.defaultDatabaseName =
 canal.instance.connectionCharset = UTF-8
 
 # table regex
-canal.instance.filter.regex = .&lowast;\\..&lowast;                     # 默认抽取所有表
+canal.instance.filter.regex = .&lowast;\\..&lowast;                   # 默认抽取所有表
 
 </pre>
 
-<p>启动</p>
+<p>3、启动</p>
 <pre>bin/startup.sh</pre>
 <p>查看canal进程</p>
 <pre>jps -l</pre>
 <p>应当存在com.alibaba.otter.canal.deployer.CanalLauncher进程</p>
-<h4>dbus配置</h4>
+<li><h4>dbus配置</h4></li>
 <ul>
-<li>创建dbus库，用户，授权并启动；</li>
-<li>创建dbus schema的心跳表和拉全量表；</li>
-<li>赋予dbus用户对源端数据库待抽取表的select权限；</li>
+<p>1、创建dbus库，用户，授权并启动；</p>
+<p>2、创建dbus schema的心跳表和拉全量表；</p>
+<p>3、赋予dbus用户对源端数据库待抽取表的select权限；</p>
 <p>具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/dbus.sql/">dbus.sql</a></p>
 </ul>
 <h2>一键上线步骤（如有问题具体参考FAQ<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_deployment_err">一键上线为何失败</a>）</h2>
