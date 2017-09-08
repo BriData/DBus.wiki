@@ -9,7 +9,7 @@
 
 发送全量拉取请求后，可以在zk上查看拉取进度信息，有两种方式可以查看拉取进度：
 
-1）进入web ZK Manager模块，找到/DBus/FullPuller节点，该节点中存放全量拉取结果信息，找到mydb/cbm/t22/11，该节点即为上一步要拉取的table进度信息。
+1）进入web ZK Manager模块，找到/DBus/FullPuller节点，该节点中存放全量拉取结果信息，找到t22/11，该节点即为上一步要拉取的table进度信息。
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/6initial_load_2.png" alt="" height="273"></p>
 
 2）通过ReadZK功能读取进度信息。
