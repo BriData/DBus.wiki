@@ -4,7 +4,7 @@
 * [Usage(1). Download, Install, Config](https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config)
 * [Usage(2). Start and Check](https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check)
 * [Usage(3). web configuration](https://github.com/BriData/DBus/wiki/Usage(3)-web-basic-configuration)
-* [Usage(4). quick deployment](https://github.com/BriData/DBus/wiki/Usage(4)----quick-deployment)
+* [Usage(4). quick deployment](https://github.com/BriData/DBus/wiki/Usage(4)-quick-deployment)
 * [Usage(5). add schema and table](https://github.com/BriData/DBus/wiki/Usage(5)-add-schema-and-table)
 * [Usage(6). Initial load](https://github.com/BriData/DBus/wiki/Usage(6)-initial-load)
 * [Usage(7). global fullpuller](https://github.com/BriData/DBus/wiki/Usage(7)-global-fullpuller)
