@@ -58,17 +58,6 @@
 
 应当存在org.apache.storm.daemon.nimbus、org.apache.storm.ui.core、org.apache.storm.daemon.supervisor进程
 
-# 5 Canal
-
-启动
-
-    bin/startup.sh
-
-查看canal进程
-
-    jps -l
-
-应当存在com.alibaba.otter.canal.deployer.CanalLauncher进程
 
 # 6 Grafana
 

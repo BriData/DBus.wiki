@@ -1,14 +1,45 @@
 <h3>DBA配置说明</h3>
 以对schemaName1.tableName1的抽取为例，canal配置和dbus配置如下
-<h4>Canal配置</h4>
-<p>在canal安装目录下，修改配置文件</p>
-<pre>
-vim conf/canal.properties
-canal.zkServers=ip:port/DBus/canal          # 配置zk中canal节点
-canal.instance.filter.query.dcl = true      # 抽取dcl语句
-canal.instance.filter.query.dml = true      # 抽取dml语句</pre>
+<h4>Canal</h4>
 <p>在源库中创建Canal用户，授权并启动，具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
 详细信息参考canal wiki说明：<a href="https://github.com/alibaba/canal/wiki/QuickStart">canal官方文档</a></p>
+<p>在canal安装目录下，修改配置文件</p>
+<pre>
+cd /app/dbus-0.3.0/canal
+
+vim conf/canal.properties
+canal.port=port                                          # canal端口号，同一台服务器上不能相同
+canal.zkServers=ip:port/DBus/canal/otter-testdb          # 配置zk中canal节点，testdb是新加线的名称，此路径必须和zk上/DBUS/Extractor/testdb-mysql-extractor/config.properties中的canal.zk.path相同
+canal.instance.filter.query.dcl = true                   # 抽取dcl语句
+canal.instance.filter.query.dml = true                   # 抽取dml语句
+
+mkdir conf/testdb
+vim conf/testdb/instance.properties
+
+canal.instance.mysql.slaveId = 1234
+
+# position info
+canal.instance.master.address = ip:port                  # mysql主机ip与端口
+canal.instance.master.journal.name =
+canal.instance.master.position =
+canal.instance.master.timestamp =
+
+# username/password
+canal.instance.dbUsername = canal                        # canal账号
+canal.instance.dbPassword = canal                        # canal密码
+canal.instance.defaultDatabaseName =
+canal.instance.connectionCharset = UTF-8
+
+# table regex
+canal.instance.filter.regex = .&lowast;\\..&lowast;                     # 默认抽取所有表
+
+</pre>
+
+<p>启动</p>
+<pre>bin/startup.sh</pre>
+<p>查看canal进程</p>
+<pre>jps -l</pre>
+<p>应当存在com.alibaba.otter.canal.deployer.CanalLauncher进程</p>
 <h4>dbus配置</h4>
 <ul>
 <li>创建dbus库，用户，授权并启动；</li>
