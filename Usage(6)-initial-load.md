@@ -1,4 +1,4 @@
-# 全量拉取
+## 全量拉取
 
 1. 进入web Data Table模块，点击FullPuller按钮，发送全量请求消息，如下图所示。
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/6initial_load_1.png" alt="" height="273"></p>
