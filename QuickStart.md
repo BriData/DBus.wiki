@@ -63,15 +63,15 @@ source /app/dbus-0.3.0/DBus-0.3.0.sql</pre>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_4_4.png" alt="" height="273"></p>
 
 <h2>5 验证是否安装成功</h2>
-<p>1.插入数据验证&nbsp;&nbsp;&nbsp;&nbsp;dbus030test账户密码参考/app/dbus-0.3.0/readme.txt
+<p>1.插入数据验证&nbsp;&nbsp;&nbsp;&nbsp;testschema账户密码参考/app/dbus-0.3.0/readme.txt
 <pre class="java" name="code">
 #登录测试用户
-mysql -u test -p     
+mysql -u testschema -p     
 
 #执行测试脚本
-use dbus030test;
-INSERT INTO dbus_030_test_table (NAME, BIRTHDAY) VALUES ('ASFASFASF', '2017-09-04 11:32:20');
-INSERT INTO dbus_030_test_table (NAME, BIRTHDAY) VALUES ('QWEQWEQWE', '2017-09-05 11:32:20');
+use testdb;
+INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('ASFASFASF', '2017-09-04 11:32:20');
+INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('QWEQWEQWE', '2017-09-05 11:32:20');
 </pre>
 </p>
 
