@@ -2,7 +2,7 @@
 
 1. 保证部署web的机器能够免密登录到部署storm nimbus的机器。
 
-2. 全量、增量、抽取进程程序的jar包需放在storm nimbus的目录下，具体如何放置，请参照：<a href="https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check # 4 Storm">Usage(2) Start and Check--4 storm</a>
+2. 全量、增量、抽取进程程序的jar包需放在storm nimbus的目录下，具体如何放置，请参照：<a href="https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check">Usage(2) Start and Check--4 storm</a>
 <h2>全局配置</h2>
 <p>此部分为一些全局配置信息，如kafka、zk地址、storm启动脚本路径等，与zk manager部分的/DBus/Commons路径下的配置文件相对应global.properties中的配置内容</p>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/web-basic-config_01.png" alt="" height="190"></p>
