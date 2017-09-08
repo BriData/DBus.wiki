@@ -63,10 +63,10 @@ source /app/dbus-0.3.0/DBus-0.3.0.sql</pre>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_4_4.png" alt="" height="273"></p>
 
 <h2>5 验证是否安装成功</h2>
-<p>1.插入数据验证&nbsp;&nbsp;&nbsp;&nbsp;testschema账户密码参考/app/dbus-0.3.0/readme.txt
+<p>1.插入数据验证
 <pre class="java" name="code">
 #登录测试用户
-mysql -u testschema -p     
+mysql -u testschema -p     #testschema账户密码参考/app/dbus-0.3.0/readme.txt
 
 #执行测试脚本
 use testdb;
