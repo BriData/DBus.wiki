@@ -1,6 +1,6 @@
 在使用web一键部署时，需要满足两个前提：
 
-1. 保证部署web的机器能够免密登录到部署storm nimbus的机器。
+1. 保证部署web的机器能够**免密登录**到部署storm nimbus的机器。
 
 2. 全量、增量、抽取进程程序的jar包需放在storm nimbus的目录下，具体如何放置，请参照：<a href="https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check">Usage(2) Start and Check--4 storm</a>
 <h2>全局配置</h2>
