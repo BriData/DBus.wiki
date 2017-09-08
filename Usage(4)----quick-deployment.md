@@ -17,6 +17,9 @@ canal.zkServers=ip:port/DBus/canal/otter-testdb          # 配置zk中canal节�
 canal.instance.filter.query.dcl = true                   # 抽取dcl语句
 canal.instance.filter.query.dml = true                   # 抽取dml语句</pre>
 <pre>
+在zk中创建节点/DBus/canal/otter-testdb
+</pre>
+<pre>
 mkdir conf/testdb
 vim conf/testdb/instance.properties
 
