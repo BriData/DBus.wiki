@@ -16,14 +16,14 @@
 ## 安装和用法
 详细安装和用法请参考：
 
-* Usage(1) 安装配置各依赖组件说明(canal，zk，kafka，storm，influx，grafana), link
-* Usage(2) 各相关部件启动和检查基本状态， link
-* Usage(3) web基础配置(全局配置，ssh），link
-* Usage(4) 加新线流程， link
-* Usage(5) 新增加schema和table表， link
-* Usage(6) 拉全量和观察状态,  link
-* Usage(7) 独立拉全量（部署和使用), link
-* Usage(8) 邮件和短信的自定义, link
+* [Usage(1) 安装配置各依赖组件说明(zk, kafka, storm, canal，grafana，influx，dbus-web, dbus-heartbeart)](https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config)
+* [Usage(2) 各相关部件启动和检查基本状态](https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check)
+* [Usage(3) web基础配置](https://github.com/BriData/DBus/wiki/Usage(3)-web-basic-configuration)
+* [Usage(4) 加新线流程](https://github.com/BriData/DBus/wiki/Usage(4)-quick-deployment)
+* [Usage(5) 新增加schema和table表](https://github.com/BriData/DBus/wiki/Usage(5)-add-schema-and-table)
+* [Usage(6) 拉全量和观察状态](https://github.com/BriData/DBus/wiki/Usage(6)-initial-load)
+* [Usage(7) 独立拉全量（部署和使用)(https://github.com/BriData/DBus/wiki/Usage(7)-global-fullpuller)
+* [Usage(8) 邮件和短信的自定义)(https://github.com/BriData/DBus/wiki/Usage(8)-sms-&-mail-customize)
 
 ## 系统架构
 关于系统介绍, 请参考 [System Architecture](https://github.com/BriData/DBus/wiki/System-Architecture)
