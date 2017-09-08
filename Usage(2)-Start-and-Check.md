@@ -61,7 +61,7 @@
 ## 全量、增量、抽取进程jar包
 Dbus程序jar包应放置在特定文件夹下，供Dbus web一键部署使用：
 1. 创建splitter_puller、stream、extractor三个文件夹，分别用于存放全量、增量、抽取进程三个程序的jar包，获取jar包：ref 如图所示：
-！(https://github.com/BriData/DBus/blob/master/img/global_full_puller_1.png)
+！[](https://github.com/BriData/DBus/blob/master/img/global_full_puller_1.png)
 
 # 6 Grafana
 
