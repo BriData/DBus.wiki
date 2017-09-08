@@ -23,7 +23,7 @@
 * [Usage(5) 新增加schema和table表](https://github.com/BriData/DBus/wiki/Usage(5)-add-schema-and-table)
 * [Usage(6) 拉全量和观察状态](https://github.com/BriData/DBus/wiki/Usage(6)-initial-load)
 * [Usage(7) 独立拉全量（部署和使用)](https://github.com/BriData/DBus/wiki/Usage(7)-global-fullpuller)
-* [Usage(8) 邮件和短信的自定义)](https://github.com/BriData/DBus/wiki/Usage(8)-sms-&-mail-customize)
+* [Usage(8) 邮件和短信的自定义](https://github.com/BriData/DBus/wiki/Usage(8)-sms-&-mail-customize)
 
 ## 系统架构
 关于系统介绍, 请参考 [System Architecture](https://github.com/BriData/DBus/wiki/System-Architecture)

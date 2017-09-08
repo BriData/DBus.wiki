@@ -50,7 +50,7 @@ tar -zxvf dbus-0.3.0.tar.gz</pre>
 <pre class="java" name="code">#以root身份登录mysql客户端，执行初始化脚本
 source /app/dbus-0.3.0/DBus-0.3.0.sql</pre>
 
-<p>4.启动dbus-0.3.0  （启动项比较多，请耐心等待）
+<p>4.启动dbus-0.3.0  （启动项比较多，请耐心等待，如果失败请查看<a href="https://github.com/BriData/DBus/wiki/FAQ#q4%E4%B8%80%E9%94%AE%E4%B8%8A%E7%BA%BF%E4%B8%BA%E4%BD%95%E5%A4%B1%E8%B4%A5" target="_blank">Q4:一键上线为何失败？</a>）
 <pre class="java" name="code">cd /app/dbus-0.3.0
 ./start.sh</pre>
 </p>

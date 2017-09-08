@@ -1,5 +1,5 @@
 <h2>现有data source中添加新schema和table</h2>
-前置条件：在添加schema或table之前需要将给源端数据库dbus用户授相关表的 `select` 权限。请参考FAQ：请参考FAQ：<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_auth_tab2dbus">Q6:如何授权dbus用户读取源端表</a>
+前置条件：在添加schema或table之前需要将给源端数据库dbus用户授相关表的 `select` 权限。请参考FAQ：<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_auth_tab2dbus">Q6:如何授权dbus用户读取源端表</a>
 
 <h3>1.&nbsp;添加schema操作步骤</h3>
 <p>
