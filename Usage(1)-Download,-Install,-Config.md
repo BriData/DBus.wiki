@@ -1,4 +1,4 @@
-dbus依赖一些组件，以下是依赖组件的配置和安装说明。
+# DBus依赖一些组件，以下是依赖组件的配置和安装说明
 
 # 1 ZooKeeper
 
@@ -54,8 +54,6 @@ dbus依赖一些组件，以下是依赖组件的配置和安装说明。
     canal.instance.filter.query.dcl = true      # 抽取dcl语句
     canal.instance.filter.query.dml = true      # 抽取dml语句
 
-在源库导入[Canal配置脚本](https://github.com/BriData/DBus/blob/master/initScript/canal.sql)
-
 详细配置请参考：https://github.com/alibaba/canal/wiki
 
 # 6 Grafana
@@ -68,15 +66,11 @@ dbus依赖一些组件，以下是依赖组件的配置和安装说明。
 
 请参考：https://github.com/BriData/DBus/wiki/QuickStart#2-influxdb%E9%85%8D%E7%BD%AE
 
-# 8 DBus MySql脚本
+# 8 DBus 管理库脚本
 
 在管理库导入[DBus管理库脚本](https://github.com/BriData/DBus/blob/master/initScript/dbusmgr.sql)
 
     source dbusmgr.sql
-
-在源库导入[DBus源库脚本](https://github.com/BriData/DBus/blob/master/initScript/dbus.sql)
-
-    source dbus.sql
 
 # 9 DBus Web
 
@@ -85,10 +79,16 @@ dbus依赖一些组件，以下是依赖组件的配置和安装说明。
     cd /app/dbus-0.3.0/dbus-mgr-0.3.0/conf
 
     vim application.properties
+
+    administrator = admin                                   # 登陆用户名
+    password = admin                                        # 登陆密码
+
     zk.servers=ip1:port,ip2:port,...                        # zk集群地址与端口
+
 
     vim mybatis.properties
     driver=com.mysql.jdbc.Driver                            # 驱动
     url=jdbc:mysql://ip:port/dbus?characterEncoding=utf-8   # jdbc连接
     username=dbus                                           # 用户名
     password=dbus                                           # 密码
+

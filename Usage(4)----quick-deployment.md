@@ -1,6 +1,6 @@
 <h3>DBA配置说明</h3>
 以对schemaName1.tableName1的抽取为例，canal配置和dbus配置如下
-<h4>Canal配置</h4>
+<h4>Canal</h4>
 <ul>
 创建Canal用户，授权并启动
 <p>具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>

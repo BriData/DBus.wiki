@@ -1,5 +1,18 @@
 # 1 ZooKeeper
 
+初始化配置
+
+    vim /app/dbus-0.3.0/dbus-tools-0.3.0/conf/zk.properties
+
+    dbus.zookeeper.servers=ip:port                                # zk集群地址端口
+    dbus.kafka.BootstrapServers=ip:port                           # kafka集群地址端口
+
+    vim /app/dbus-0.3.0/dbus-tools-0.3.0/conf/InitZooKeeper/mysql.properties
+
+    url=jdbc:mysql://ip:port/dbusmgr?characterEncoding=utf-8      # jdbc连接串
+    username=dbusmgr                                              # mysql管理库账号
+    password=j0<C6cqcqr:DbusMgr                                   # mysql管理库密码
+
 启动
 
     bin/zkServer.sh start
@@ -80,3 +93,8 @@ tar.gz启动方式
     ./manager.sh start                     # manager
     ./httpserver.sh start                  # web
     ./proxy.sh start                       # proxy
+
+用户名和密码默认都是`admin`
+修改方法参见[Usage(1)](https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config#9-dbus-web)
+
+启动后，访问  即可使用DBus Web
