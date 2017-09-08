@@ -58,6 +58,10 @@
 
 应当存在org.apache.storm.daemon.nimbus、org.apache.storm.ui.core、org.apache.storm.daemon.supervisor进程
 
+##storm jars
+Dbus web实现了一键部署功能，需要满足两个前提：
+1. 创建splitter_puller、stream、extractor三个文件夹，分别用于存放全量、增量、抽取进程三个程序的jar包，获取jar包：ref 如图所示：
+
 
 # 6 Grafana
 
