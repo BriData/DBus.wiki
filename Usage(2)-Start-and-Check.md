@@ -1,6 +1,3 @@
-[_Q1:为什么grafana不显示统计数据？_](#storm)
-
-
 # 1 ZooKeeper
 
 初始化配置
