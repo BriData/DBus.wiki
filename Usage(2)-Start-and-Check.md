@@ -58,8 +58,7 @@
 
 应当存在org.apache.storm.daemon.nimbus、org.apache.storm.ui.core、org.apache.storm.daemon.supervisor进程
 
-
-# 6 Grafana
+# 5 Grafana
 
 rpm启动方式
 
@@ -73,7 +72,7 @@ tar.gz启动方式
 
     http://[ip]:3000
 
-# 7 DBus Web
+# 6 DBus Web
 
 启动
 
@@ -86,4 +85,16 @@ tar.gz启动方式
 用户名和密码默认都是`admin`
 修改方法参见[Usage(1)](https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config#9-dbus-web)
 
-启动后，访问  即可使用DBus Web
+DBus Web 访问地址为 http://ip:65532/dbus/
+
+# 7 心跳
+
+启动
+
+    /app/dbus-0.3.0/dbus-heartbeat-0.3.0/heartbeat.sh
+
+检查是否启动成功
+
+    jps -l
+
+应当存在 `com.creditease.dbus.heartbeat.start.Start` 进程

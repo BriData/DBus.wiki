@@ -47,18 +47,11 @@
 
 下载地址：https://github.com/alibaba/canal/releases
 
-配置：
-
-    vim conf/canal.properties
-    canal.zkServers=ip:port/DBus/canal          # 配置zk中canal节点
-    canal.instance.filter.query.dcl = true      # 抽取dcl语句
-    canal.instance.filter.query.dml = true      # 抽取dml语句
-
-详细配置请参考：https://github.com/alibaba/canal/wiki
-
 # 6 Grafana
 
 下载地址：https://grafana.com/grafana/download
+
+导入配置脚本[Schema](https://github.com/BriData/DBus/blob/master/initScript/grafana-schema.cfg)和[Table](https://github.com/BriData/DBus/blob/master/initScript/grafana-table.cfg)
 
 # 7 Influxdb
 
@@ -87,8 +80,18 @@
 
 
     vim mybatis.properties
-    driver=com.mysql.jdbc.Driver                            # 驱动
-    url=jdbc:mysql://ip:port/dbus?characterEncoding=utf-8   # jdbc连接
-    username=dbus                                           # 用户名
-    password=dbus                                           # 密码
+    url=jdbc:mysql://ip:port/dbus?characterEncoding=utf-8   # DBus管理库JDBC连接串
+    username=dbus                                           # DBus管理库账号
+    password=dbus                                           # DBus管理库密码
 
+# 10 心跳
+
+配置
+
+    vim /app/dbus-0.3.0/dbus-heartbeat-0.3.0/conf/zk.properties
+    zk.str=ip:2181                                                     # zk地址端口
+
+    vim /app/dbus-0.3.0/dbus-heartbeat-0.3.0/conf/jdbc.properties
+    DB_URL=jdbc:mysql://localhost:3306/dbusmgr?characterEncoding=utf-8 # DBus管理库JDBC连接串
+    DB_USER=dbusmgr                                                    # DBus管理库账号
+    DB_PWD=j0<C6cqcqr:DbusMgr                                          # DBus管理库密码
