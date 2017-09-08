@@ -39,7 +39,7 @@ CREATE USER "dbus" WITH PASSWORD 'dbus!@#123'
 ALTER RETENTION POLICY autogen ON dbus_stat_db DURATION 15d</pre>
 
 <h2>3 DBus-0.3.0下载、安装、启动</h2>
-<p>1.下载dbus-0.3.0&nbsp;&nbsp;&nbsp;&nbsp;访问：<a href="#" target="_blank">url</a></p>
+<p>1.下载dbus-0.3.0&nbsp;&nbsp;&nbsp;&nbsp;访问：<a href="https://pan.baidu.com/s/1misWlug" target="_blank">https://pan.baidu.com/s/1misWlug</a></p>
 <p>2.安装dbus-0.3.0&nbsp;&nbsp;<font color="red">必须在app目录下</font>
 <pre class="java" name="code">
 mkdir /app
