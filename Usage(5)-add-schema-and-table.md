@@ -7,7 +7,7 @@
 1.2&nbsp;找到要添加新schema的data source点击“add schema”按钮，进入新增schema页面，如下图：
 <img src="https://github.com/BriData/DBus/blob/master/img/add_schema_table_1.png" />
 
-选择要抽取的schema（数据库名称）后列表会自动刷新显示当前选择的数据库中的表，选中要抽取数据的表后，点击”Next”按钮，系统提示“insert x tables success!”则添加schema成功，此时页面会跳转到table列表页面，如下图。如果找不到想要添加的schema或表，请参考FAQ：[如何授权dbus用户读取源端表](link)。
+选择要抽取的schema（数据库名称）后列表会自动刷新显示当前选择的数据库中的表，选中要抽取数据的表后，点击”Next”按钮，系统提示“insert x tables success!”则添加schema成功，此时页面会跳转到table列表页面，如下图。如果找不到想要添加的schema或表，请参考FAQ：[Q6:如何授权dbus用户读取源端表](https://github.com/BriData/DBus/wiki/FAQ#faq_auth_tab2dbus)。
 <img src="https://github.com/BriData/DBus/blob/master/img/add_schema_table_6.png" style="width:869px;border:solid 2px #ddd;"/>
 </p>
 <p>
@@ -23,7 +23,7 @@
 <p>
 2.2&nbsp;找到要添加新table的schema点击“add table”按钮，进入新增table页面（如下图）
 <img src="https://github.com/BriData/DBus/blob/master/img/add_schema_table_3.png" style="width:869px"/>
-在列表中选中要抽取的表后，点击”Next”按钮，系统提示“insert x tables success!”则添加table成功.此时页面会跳转到table列表页面，如下图。如果找不到想要添加的表，请参考FAQ：[如何授权dbus用户读取源端表](#)。
+在列表中选中要抽取的表后，点击”Next”按钮，系统提示“insert x tables success!”则添加table成功.此时页面会跳转到table列表页面，如下图。如果找不到想要添加的表，请参考FAQ：[Q6:如何授权dbus用户读取源端表](https://github.com/BriData/DBus/wiki/FAQ#faq_auth_tab2dbus)。
 <img src="https://github.com/BriData/DBus/blob/master/img/add_schema_table_6.png" style="width:869px;border:solid 2px #ddd;"/>
 </p>
 <p>

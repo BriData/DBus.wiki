@@ -43,7 +43,7 @@
 
 启动方法请参考：https://github.com/yahoo/kafka-manager#starting-the-service
 
-# 4 Storm
+# 4 <a name="storm">Storm</a>
 
 启动
 
@@ -60,12 +60,12 @@
 
 全量、增量、抽取进程jar包
 
-   Dbus程序jar包应放置在特定文件夹下，供Dbus web一键部署使用：
+   DBus程序jar包应放置在指定文件夹下，供DBus web一键部署使用（也可手动启动jar包）：
 
 创建splitter_puller、stream、extractor三个文件夹，分别用于存放全量、增量、抽取进程三个程序的jar包，<a href="">获取jar包</a>，如图所示。
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/3storm_jars_dir.png" alt="" height="273"></p>
 
-配置web启动全量、增量、抽取脚本
+配置web启动全量、增量、抽取进程启动脚本
 
    将启动脚本放在storm目录下，当web一键部署时，会调用该脚本启动全量、增量、抽取进程，<a href="https://github.com/BriData/DBus/blob/master/initScript/startTopology.sh">获取脚本</a>，如图所示。
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/3storm_startTopology_dir.png" alt="" height="273"></p>
