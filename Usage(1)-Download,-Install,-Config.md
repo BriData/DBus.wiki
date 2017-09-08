@@ -89,7 +89,7 @@
 配置
 
     vim /app/dbus-0.3.0/dbus-heartbeat-0.3.0/conf/zk.properties
-    zk.str=ip:2181                                                     # zk地址端口
+    zk.str=ip:port                                                     # zk地址和端口
 
     vim /app/dbus-0.3.0/dbus-heartbeat-0.3.0/conf/jdbc.properties
     DB_URL=jdbc:mysql://localhost:3306/dbusmgr?characterEncoding=utf-8 # DBus管理库JDBC连接串
