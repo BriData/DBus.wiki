@@ -1,7 +1,11 @@
 <h3>DBA配置说明</h3>
 以对schemaName1.tableName1的抽取为例，canal配置和dbus配置如下
-<h4>Canal</h4>
+<li><h4>Canal</h4></li>
 <p>在源库中创建Canal用户，授权并启动，具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
+<pre>-- canal密码可由dba指定
+CREATE USER canal IDENTIFIED BY '你的密码:Canal';  
+GRANT SELECT, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'canal'@'%';
+FLUSH PRIVILEGES; </pre>
 详细信息参考canal wiki说明：<a href="https://github.com/alibaba/canal/wiki/QuickStart">canal官方文档</a></p>
 <p>在canal安装目录下，修改配置文件</p>
 <pre>
@@ -11,8 +15,8 @@ vim conf/canal.properties
 canal.port=port                                          # canal端口号，同一台服务器上不能相同
 canal.zkServers=ip:port/DBus/canal/otter-testdb          # 配置zk中canal节点，testdb是新加线的名称，此路径必须和zk上/DBUS/Extractor/testdb-mysql-extractor/config.properties中的canal.zk.path相同
 canal.instance.filter.query.dcl = true                   # 抽取dcl语句
-canal.instance.filter.query.dml = true                   # 抽取dml语句
-
+canal.instance.filter.query.dml = true                   # 抽取dml语句</pre>
+<pre>
 mkdir conf/testdb
 vim conf/testdb/instance.properties
 
@@ -31,7 +35,7 @@ canal.instance.defaultDatabaseName =
 canal.instance.connectionCharset = UTF-8
 
 # table regex
-canal.instance.filter.regex = .&lowast;\\..&lowast;                     # 默认抽取所有表
+canal.instance.filter.regex = .&lowast;\\..&lowast;                   # 默认抽取所有表
 
 </pre>
 
