@@ -1,3 +1,6 @@
+[_Q1:为什么grafana不显示统计数据？_](#storm)
+
+
 # 1 ZooKeeper
 
 初始化配置
@@ -44,7 +47,7 @@
 
 启动方法请参考：https://github.com/yahoo/kafka-manager#starting-the-service
 
-# 4 Storm
+# 4 <a name="storm">Storm</a>
 
 启动
 
