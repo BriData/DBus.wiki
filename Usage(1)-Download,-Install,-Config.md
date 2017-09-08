@@ -6,7 +6,7 @@
 
 配置
 
-    vim zoo.cfg
+    vim /app/dbus-0.3.0/zookeeper-3.4.6/conf/zoo.cfg
     maxClientCnxns=0                    # 单个客户端最大连接数，0为不限制
     autopurge.snapRetainCount=3         # 日志和快照文件保留3个
     autopurge.purgeInterval=1           # 日志和快照文件清理周期为1小时
@@ -20,7 +20,7 @@
 
 配置：
 
-    vim config/server.properties:
+    vim /app/dbus-0.3.0/kafka_2.11-0.10.0.0/config/server.properties:
     message.max.bytes=10485760          # 消息最大为10M
     delete.topic.enable=true            # 允许真正删除topic
 
@@ -39,7 +39,7 @@
 
 配置：
 
-    vim conf/storm.yaml
+    vim /app/dbus-0.3.0/apache-storm-1.0.1/conf/storm.yaml
     nimbus.seeds: ["ip1","ip2",...]     # 高可用
     worker.childopts="-Xmx3072m"        # 推荐配置worker内存大小为3G
 

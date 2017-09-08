@@ -1,6 +1,11 @@
 # 1 ZooKeeper
 
-初始化配置
+启动
+
+    cd /app/dbus-0.3.0/zookeeper-3.4.6/bin
+    ./zkServer.sh start
+
+初始化
 
     vim /app/dbus-0.3.0/dbus-tools-0.3.0/conf/zk.properties
 
@@ -13,12 +18,6 @@
     username=dbusmgr                                              # mysql管理库账号
     password=j0<C6cqcqr:DbusMgr                                   # mysql管理库密码
 
-启动
-
-    bin/zkServer.sh start
-
-初始化
-
     cd /app/dbus-0.3.0/dbus-tools-0.3.0/bin
     ./initZK.sh
 
@@ -26,7 +25,7 @@
 
 启动
 
-    nohup bin/kafka-server-start.sh config/server.properties &
+    nohup /app/dbus-0.3.0/kafka_2.11-0.10.0.0/bin/kafka-server-start.sh config/server.properties &
 
 使用如下命令查看
 
@@ -36,9 +35,9 @@
 
 查看kafka日志文件
 
-    tail -f logs/server.log
+    tail -f /app/dbus-0.3.0/kafka_2.11-0.10.0.0/logs/server.log
 
-如果出现INFO [Kafka Server 1], started (kafka.server.KafkaServer)，则表明kafka启动成功
+如果出现 `INFO [Kafka Server 1], started (kafka.server.KafkaServer)` 则表明kafka启动成功
 
 # 3 Kafka Manager
 
@@ -48,6 +47,7 @@
 
 启动
 
+    cd /app/dbus-0.3.0/apache-storm-1.0.1
     bin/storm nimbus &
     bin/storm supervisor &
     bin/storm ui &
@@ -80,7 +80,7 @@ rpm启动方式
 
 tar.gz启动方式
 
-    bin/grafana-server
+    /app/dbus-0.3.0/grafana-4.2.0/bin/grafana-server
 
 查看是否可以访问grafana的地址：
 
