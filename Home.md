@@ -28,8 +28,8 @@
 ## 系统架构
 关于系统介绍, 请参考 [System Architecture](https://github.com/BriData/DBus/wiki/System-Architecture)
 
-##编译代码
-关于编译代码，添加mysql包，参考 [compile](https://github.com/BriData/DBus/wiki/Build-code)
+## 编译代码
+关于编译代码，添加mysql包，参考 [compile](https://github.com/BriData/DBus/wiki/Compile-code)
 
 ## 版本相关:
 建议版本：0.3.0
