@@ -42,7 +42,7 @@ ALTER RETENTION POLICY autogen ON dbus_stat_db DURATION 15d</pre>
 <p>1.下载dbus-0.3.0&nbsp;&nbsp;&nbsp;&nbsp;访问：<a href="#" target="_blank">url</a></p>
 <p>2.安装dbus-0.3.0&nbsp;&nbsp;<font color="red">必须在app目录下</font>
 <pre class="java" name="code">
-cd app
+cd /app
 tar -zxvf dbus-0.3.0.tar.gz</pre>
 </p>
 <p>3.初始化mysql数据库</p>
