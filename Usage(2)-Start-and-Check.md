@@ -97,7 +97,7 @@ tar.gz启动方式
     ./proxy.sh start                       # proxy
 
 用户名和密码默认都是`admin`
-修改方法参见[Usage(1)](https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config#9-dbus-web)
+修改方法参见[Usage(1)#9-dbus-web](https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config#9-dbus-web)
 
 DBus Web 访问地址为 http://ip:65532/dbus/
 
