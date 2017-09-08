@@ -70,7 +70,7 @@ source /app/dbus-0.3.0/DBus-0.3.0.sql</pre>
 mysql -u testschema -p     #testschema账户密码参考/app/dbus-0.3.0/readme.txt
 
 #执行测试脚本
-use testdb;
+use testschema;
 INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('ASFASFASF', '2017-09-04 11:32:20');
 INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('QWEQWEQWE', '2017-09-05 11:32:20');
 </pre>
