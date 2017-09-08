@@ -16,9 +16,7 @@ canal.port=port                                          # canal端口号，同�
 canal.zkServers=ip:port/DBus/canal/otter-testdb          # 配置zk中canal节点，testdb是新加线的名称，此路径必须和zk上/DBUS/Extractor/testdb-mysql-extractor/config.properties中的canal.zk.path相同
 canal.instance.filter.query.dcl = true                   # 抽取dcl语句
 canal.instance.filter.query.dml = true                   # 抽取dml语句</pre>
-<pre>
-在zk中创建节点/DBus/canal/otter-testdb
-</pre>
+
 <pre>
 mkdir conf/testdb
 vim conf/testdb/instance.properties
@@ -41,8 +39,11 @@ canal.instance.connectionCharset = UTF-8
 canal.instance.filter.regex = .&lowast;\\..&lowast;                   # 默认抽取所有表
 
 </pre>
-
-<p>3、启动</p>
+<p>3、zk上的相关配置</p>
+<pre>
+在zk中创建节点/DBus/canal/otter-testdb
+</pre>
+<p>4、启动</p>
 <pre>bin/startup.sh</pre>
 <p>查看canal进程</p>
 <pre>jps -l</pre>
