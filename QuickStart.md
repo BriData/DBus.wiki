@@ -78,4 +78,4 @@ INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('QWEQWEQWE', '2017-09-05 11:32:2
 <p>2.查看DBus是否实时获取到数据</p>
 <p><img width="300" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_1.png" alt="" height="273"></p>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_2.png" alt="" height="273"></p>
-<p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_3.png" alt="" height="273"></p>
+<p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_4.png" alt="" height="273"></p>
