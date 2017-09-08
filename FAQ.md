@@ -7,6 +7,8 @@
 [_Q4:一键上线为何失败？_](#faq_deployment_err)
 
 [_Q5:如何看监控和报警？_](#faq_view_monitor_alarm)
+
+[_Q6:如何授权dbus用户读取源端表_](#faq_howto_auth_src_tab_to_dbus)
 ***
 
 ## <a name="faq_grafana_err">Q1:为什么grafana不显示统计数据？</a>
@@ -74,3 +76,10 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
 ## 心跳日志
 
 在心跳log中，搜索关键字：`Address`或`Subject`或`Contents`，即可找到报警记录
+
+## <a name=” faq_howto_auth_src_tab_to_dbus”>Q6:如何授权dbus用户读取源端表</a>
+dbus web会通过`data source` 中的 `slave_url` 和 `dbus` 用户与源库建立jdbc连接，以便于通过dbus web配置以及通过使用dbus系统进行初始化数据拉去，因此为了能够读取到源库表的信息，需要给`dbus`用户赋带抽取表的查询权限，具体授权语句如下：
+```sql
+-- db.table 是需要同步的表名
+GRANT select on db1.table   TO dbus;
+```
