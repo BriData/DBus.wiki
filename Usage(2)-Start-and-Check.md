@@ -66,6 +66,9 @@
 
 配置web启动全量、增量、抽取脚本
    将启动脚本放在storm目录下，当web一键部署时，会调用该脚本启动全量、增量、抽取进程，<a href="https://github.com/BriData/DBus/blob/master/initScript/startTopology.sh">获取脚本</a>，如图所示。
+<p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/3storm_startTopology_dir.png" alt="" height="273"></p>
+
+
 
 # 6 Grafana
 
