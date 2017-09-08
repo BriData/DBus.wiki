@@ -39,7 +39,7 @@ CREATE USER "dbus" WITH PASSWORD 'dbus!@#123'
 ALTER RETENTION POLICY autogen ON dbus_stat_db DURATION 15d</pre>
 
 <h2>3 DBus-0.3.0下载、安装、启动</h2>
-<p>1.下载dbus-0.3.0DB&nbsp;&nbsp;&nbsp;&nbsp;访问：<a href="#" target="_blank">url</a></p>
+<p>1.下载dbus-0.3.0&nbsp;&nbsp;&nbsp;&nbsp;访问：<a href="#" target="_blank">url</a></p>
 <p>2.安装dbus-0.3.0&nbsp;&nbsp;<font color="red">必须在app目录下</font>
 <pre class="java" name="code">
 cd app
@@ -63,19 +63,20 @@ source /app/dbus-0.3.0/DBus-0.3.0.sql</pre>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_4_4.png" alt="" height="273"></p>
 
 <h2>5 验证是否安装成功</h2>
-<p>1.插入数据验证&nbsp;&nbsp;&nbsp;&nbsp;dbus030test账户密码参考/app/dbus-0.3.0/readme.txt
+<p>1.插入数据验证
 <pre class="java" name="code">
 #登录测试用户
-mysql -u test -p     
+mysql -u testschema -p     #testschema账户密码参考/app/dbus-0.3.0/readme.txt
 
 #执行测试脚本
-use dbus030test;
-INSERT INTO dbus_030_test_table (NAME, BIRTHDAY) VALUES ('ASFASFASF', '2017-09-04 11:32:20');
-INSERT INTO dbus_030_test_table (NAME, BIRTHDAY) VALUES ('QWEQWEQWE', '2017-09-05 11:32:20');
+use testdb;
+INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('ASFASFASF', '2017-09-04 11:32:20');
+INSERT INTO test_table (NAME, BIRTHDAY) VALUES ('QWEQWEQWE', '2017-09-05 11:32:20');
 </pre>
 </p>
 
 <p>2.查看DBus是否实时获取到数据</p>
 <p><img width="300" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_1.png" alt="" height="273"></p>
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_2.png" alt="" height="273"></p>
-<p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_3.png" alt="" height="273"></p>
+<p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_4.png" alt="" height="273"></p>
+<p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/quick_start_5_5.png" alt="" height="273"></p>

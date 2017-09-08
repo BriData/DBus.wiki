@@ -1,11 +1,14 @@
 <h3>DBA配置说明</h3>
 以对schemaName1.tableName1的抽取为例，canal配置和dbus配置如下
-<h4>Canal</h4>
-<ul>
-创建Canal用户，授权并启动
-<p>具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
+<h4>Canal配置</h4>
+<p>在canal安装目录下，修改配置文件</p>
+<pre>
+vim conf/canal.properties
+canal.zkServers=ip:port/DBus/canal          # 配置zk中canal节点
+canal.instance.filter.query.dcl = true      # 抽取dcl语句
+canal.instance.filter.query.dml = true      # 抽取dml语句</pre>
+<p>在源库中创建Canal用户，授权并启动，具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
 详细信息参考canal wiki说明：<a href="https://github.com/alibaba/canal/wiki/QuickStart">canal官方文档</a></p>
-</ul>
 <h4>dbus配置</h4>
 <ul>
 <li>创建dbus库，用户，授权并启动；</li>
