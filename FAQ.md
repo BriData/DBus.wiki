@@ -47,13 +47,15 @@ dbus是一个包含多个模块流式计算系统，实时数据需要经过的�
 
 ## <a name="faq_deployment_err">Q4:一键上线为何失败？</a>
 
-一键上线需下列配置的支持：
-<p>1).dbusmgr</p>
-<p>2).kafka</p>
-<p>3).zookeeper</p>
-<p>4).grafana</p>
-<p>5).strom</p>
-具体参考<a href="https://github.com/BriData/DBus/wiki/Usage(1)-Download,-Install,-Config">Usage(1) Download, Install, Config</a>，<a href="https://github.com/BriData/DBus/wiki/Usage(2)-Start-and-Check">Usage(2)-Start-and-Check</a>
+一键上线的作用是配置抽取新数据库数据的完整流程，因此影响一键上线的因素非常多，下面针对一键上线中步骤中需要注意的问题：
+
+* 数据源基本信息需要填写user和password， 这里user指的是**和待抽取的数据库在同一个Mysql实例的dbus用户的用户名和密码**，dbus用户一键上线之前操作之前需要被赋予待抽取数据库表的 `select` 权限，可以参考FAQ：[Q6:如何授权dbus用户读取源端表](#faq_auth_tab2dbus)
+
+* 选择schema这一步可以参考[add schema and table流程]( https://github.com/BriData/DBus/wiki/Usage(5)-add-schema-and-table) 
+
+* 修改zk配置步骤中 ` Clone ZkConf From Templates` 的作用是将zookeeper 中的节点 `/DBus/ConfTemplates` 下的所有节点复制一份并做一些适当的修改以作为新创建的数据源的配置信息。这里能够成功的前提是在前期的准备过程中已经对`/DBus/ConfTemplates` 节点进行过初始化，初始化过程请参考：xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+* 启动Topology步骤的作用是运行三个storm topology，启动storm topology之前需要首先将topology jar和启动脚本包上传的storm nimbus所在服务器的指定目录，同时在 `global config` 中配置启动脚本所在的目录，参考：xxxxxxxxxxxxxxxxxxxxx，由于dbus web服务器和storm nimbus服务器通常不是同一台服务器，因此需要配置两台机器之间的ssh免密登录。
 
 ## <a name="faq_view_monitor_alarm">Q5:如何看监控和报警？</a>
 
@@ -84,3 +86,4 @@ dbus web会通过`data source` 中的 `slave_url` 和 `dbus` 用户与源库建�
 -- db.table 是需要同步的表名
 GRANT select on db1.table   TO dbus;
 ```
+
