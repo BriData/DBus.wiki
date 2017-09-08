@@ -1,6 +1,6 @@
 <h3>DBA配置说明</h3>
 
-<li><h4>Canal</h4></li>
+<h4>Canal</h4>
 <p>1、在源库中创建Canal用户，授权并启动，具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/canal.sql/">canal.sql</a></p>
 <pre>-- canal密码可由dba指定
 CREATE USER canal IDENTIFIED BY '你的密码:Canal';  
@@ -48,13 +48,11 @@ canal.instance.filter.regex = .&lowast;\\..&lowast;                   # 默认�
 <p>查看canal进程</p>
 <pre>jps -l</pre>
 <p>应当存在com.alibaba.otter.canal.deployer.CanalLauncher进程</p>
-<li><h4>dbus配置</h4></li>
-<ul>
+<h4>dbus配置</h4>
 <p>1、创建dbus库，用户，授权并启动；</p>
 <p>2、创建dbus schema的心跳表和拉全量表；</p>
 <p>3、赋予dbus用户对源端数据库待抽取表的select权限；</p>
 <p>具体操作见此脚本<a href="https://github.com/BriData/DBus/blob/master/initScript/dbus.sql/">dbus.sql</a></p>
-</ul>
 <h2>一键上线步骤（如有问题具体参考FAQ<a href="https://github.com/BriData/DBus/wiki/FAQ#faq_deployment_err">一键上线为何失败</a>）</h2>
 <p>1、进入dbus web页面，点击New DataLine</p>
 <p><img width="649" src="https://github.com/BriData/DBus/blob/master/img/quick%20deployment_01.png" alt="" height="300"></p>
