@@ -20,6 +20,26 @@
 点击ReadZK按钮后，显示table拉取状态信息，如下图所示。
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/6initial_load_4.png" alt="" height="273"></p>
 
+<p>其中：
+<pre class="java" name="code">
+Partitions: 分片数
+TotalCount : 总分片数
+FinishedCount : 当前完成分片数
+TotalRows : 数据总行数
+FinishedRows : 当前已拉取行数
+StartSecs : 拉取开始时间
+ConsumeSecs: 拉取数据已耗时多少
+CreateTime : 拉取请求开始时间
+UpdateTime : 更新时间
+StartTime : 拉取开始时间
+EndTime: 拉取结束时间
+ErrorMsg : 拉取过程中产生的错误信息
+Status :splitting表示正在分片，pulling表示正在拉取，ending表示拉取成功
+Version : 版本号
+BatchNo : 批次号，每拉取一次，批次号加1
+</pre>
+</p>
+
 
 
 
