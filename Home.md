@@ -34,7 +34,7 @@
 ## 版本相关:
 建议版本：0.3.0
 
-下载发布包：请参考：[downloads](https://github.com/BriData/DBus/wiki/ReleaseNotes)
+下载发布包：请参考：[downloads](https://github.com/BriData/DBus/releases)
 
 ## 版权声明
 DBus 自身使用 Apache v2.0 协议

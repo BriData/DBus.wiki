@@ -62,7 +62,7 @@
 
    DBus程序jar包应放置在指定文件夹下，供DBus web一键部署使用（也可手动启动jar包）：
 
-创建splitter_puller、stream、extractor三个文件夹，分别用于存放全量、增量、抽取进程三个程序的jar包，<a href="">获取jar包</a>，如图所示。
+创建splitter_puller、stream、extractor三个文件夹，分别用于存放全量、增量、抽取进程三个程序的jar包，<a href="https://pan.baidu.com/s/1o8wVR5o">获取jar包</a>，如图所示。
 <p><img width="590" src="https://github.com/BriData/DBus/blob/master/img/3storm_jars_dir.png" alt="" height="273"></p>
 
 配置web启动全量、增量、抽取进程启动脚本
