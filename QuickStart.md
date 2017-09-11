@@ -3,7 +3,7 @@
     <li>Java 8及以上版本；</li>
     <li>MysqlDB用于保存测试数据和dbus管理数据；</li>
     <li>Influxdb用于保存实时统计数据；</li>
-    <li>Granfana用于展示实时状态；</li>
+    <li>Grafana用于展示实时状态；</li>
 </ul>
 
 <h2>1 Mysql配置</h2>
