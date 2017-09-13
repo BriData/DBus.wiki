@@ -47,7 +47,7 @@ DBus 自身使用 Apache v2.0 协议
 可参考：[如何基于日志，同步实现数据的一致性和实时抽取?](http://dbaplus.cn/news-21-872-1.html)
 
 ## 交流和问题反馈:
-邮件交流： bridata@163.com
+邮件交流： bridata@126.com
 
 提交issue ： [issue](https://github.com/BriData/DBus/issues)
 
